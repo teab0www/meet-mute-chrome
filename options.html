@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>MeetMute - Settings</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      margin-top: 0;
+      color: #333;
+      font-size: 24px;
+    }
+    .setting-group {
+      margin: 25px 0;
+    }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: #555;
+    }
+    .info {
+      background: #e3f2fd;
+      padding: 15px;
+      border-radius: 4px;
+      margin-top: 20px;
+      font-size: 14px;
+      color: #1976d2;
+      border-left: 4px solid #2196f3;
+    }
+    .info strong {
+      display: block;
+      margin-bottom: 8px;
+    }
+    .info ul {
+      margin: 8px 0;
+      padding-left: 20px;
+    }
+    .info li {
+      margin: 4px 0;
+    }
+    button {
+      background: #1a73e8;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #1557b0;
+    }
+    .shortcut-link {
+      color: #1a73e8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .shortcut-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>MeetMute Settings</h1>
+
+    <div class="setting-group">
+      <label>Keyboard Shortcut</label>
+      <button id="openShortcuts">Configure Hotkeys</button>
+    </div>
+
+    <div class="info">
+      <strong>How to configure your hotkey:</strong>
+      <ul>
+        <li>Click the button above to open Chrome's keyboard shortcuts settings</li>
+        <li>Find "MeetMute" in the list</li>
+        <li>Click the pencil icon next to "Toggle mute/unmute"</li>
+        <li>Press your desired key combination</li>
+        <li>Default shortcut: <strong>Ctrl+Shift+M</strong> (or <strong>Cmd+Shift+M</strong> on Mac)</li>
+      </ul>
+
+      <strong style="margin-top: 15px;">How it works:</strong>
+      <ul>
+        <li>Works globally - even when Meet tabs are not active or minimized</li>
+        <li>Toggles mute in ALL active Google Meet tabs simultaneously</li>
+        <li>Ignores tabs without active meetings</li>
+        <li>Lightweight and efficient - minimal resource usage</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

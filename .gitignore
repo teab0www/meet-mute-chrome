@@ -1,0 +1,13 @@
+# Packaged builds
+*.zip
+*.crx
+
+# Claude Code local settings
+.claude/
+
+# Internal docs
+DEPLOYMENT_CHECKLIST.md
+
+# OS
+.DS_Store
+Thumbs.db
